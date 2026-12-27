@@ -1,0 +1,944 @@
+{
+  "name": "Shipflows workflow catalog",
+  "site": "https://shipflows.app",
+  "description": "Copyable AI agent workflows for operations, e-commerce, and solo founders. Each page has the problem, setup steps, failure modes, and a prompt you can copy.",
+  "generated": "2026-12-27",
+  "count": 59,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Credit Shipflows and link to https://shipflows.app. When you cite one workflow, also link to its page URL.",
+    "note": "This license covers the Shipflows catalog data and the Shipflows write-ups in this repository. The original posts, templates, and projects named under source belong to their authors and keep their own terms."
+  },
+  "contact": "hello@shipflows.app",
+  "workflows": [
+    {
+      "id": "BP-001",
+      "title": "Build a weekday industry digest before standup",
+      "url": "https://shipflows.app/workflows/daily-industry-digest",
+      "tools": [
+        "n8n",
+        "Grok Bot"
+      ],
+      "topic": "Research & Signals",
+      "source_type": "Operations Playbook",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-002",
+      "title": "Triage Shopify support tickets before a human replies",
+      "url": "https://shipflows.app/workflows/ecommerce-support-triage",
+      "tools": [
+        "n8n",
+        "ChatGPT Agent"
+      ],
+      "topic": "Support & Triage",
+      "source_type": "Community Pattern",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-003",
+      "title": "Score inbound leads and draft the first reply",
+      "url": "https://shipflows.app/workflows/inbound-lead-triage",
+      "tools": [
+        "Make",
+        "ChatGPT Agent"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "Operations Playbook",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-004",
+      "title": "Watch competitor prices and flag real moves",
+      "url": "https://shipflows.app/workflows/competitor-price-watch",
+      "tools": [
+        "Make",
+        "Grok Bot"
+      ],
+      "topic": "E-commerce Ops",
+      "source_type": "Community Pattern",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-005",
+      "title": "Assemble a Friday ops report from sheets and tickets",
+      "url": "https://shipflows.app/workflows/weekly-ops-report",
+      "tools": [
+        "Cursor",
+        "Claude Code"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "Operations Playbook",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-006",
+      "title": "Draft a week of social posts from saved research",
+      "url": "https://shipflows.app/workflows/social-from-research",
+      "tools": [
+        "Claude Code",
+        "Grok Bot"
+      ],
+      "topic": "Growth & Content",
+      "source_type": "Community Pattern",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-007",
+      "title": "Reconcile invoices against bank lines and flag gaps",
+      "url": "https://shipflows.app/workflows/invoice-bill-reconcile",
+      "tools": [
+        "n8n",
+        "Codex"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "Operations Playbook",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-008",
+      "title": "Start client onboarding the moment payment clears",
+      "url": "https://shipflows.app/workflows/client-onboarding-kit",
+      "tools": [
+        "Make",
+        "Hermes Agent"
+      ],
+      "topic": "Solo Founder Ops",
+      "source_type": "Operations Playbook",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-009",
+      "title": "Build a daily Shopify exception queue",
+      "url": "https://shipflows.app/workflows/shopify-exception-queue",
+      "tools": [
+        "n8n",
+        "Cursor"
+      ],
+      "topic": "E-commerce Ops",
+      "source_type": "Community Pattern",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-010",
+      "title": "Draft refund replies from policy and order facts",
+      "url": "https://shipflows.app/workflows/refund-reply-drafts",
+      "tools": [
+        "Grok Bot"
+      ],
+      "topic": "Support & Triage",
+      "source_type": "Community Pattern",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-011",
+      "title": "Run a research pipeline for a weekly newsletter",
+      "url": "https://shipflows.app/workflows/newsletter-research-pipeline",
+      "tools": [
+        "Hermes Agent",
+        "Claude Code"
+      ],
+      "topic": "Growth & Content",
+      "source_type": "Operations Playbook",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-012",
+      "title": "Scan market signals for a niche product category",
+      "url": "https://shipflows.app/workflows/market-signal-scan",
+      "tools": [
+        "ChatGPT Agent",
+        "Grok Bot"
+      ],
+      "topic": "Research & Signals",
+      "source_type": "Community Pattern",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-013",
+      "title": "Open the day with a founder morning brief",
+      "url": "https://shipflows.app/workflows/founder-morning-brief",
+      "tools": [
+        "Grok Bot",
+        "Hermes Agent"
+      ],
+      "topic": "Solo Founder Ops",
+      "source_type": "Operations Playbook",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-014",
+      "title": "Alert restocks before a bestseller goes to zero",
+      "url": "https://shipflows.app/workflows/inventory-restock-alerts",
+      "tools": [
+        "Make",
+        "n8n"
+      ],
+      "topic": "E-commerce Ops",
+      "source_type": "Community Pattern",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-015",
+      "title": "Cluster a week of support tickets into product fixes",
+      "url": "https://shipflows.app/workflows/support-ticket-clusters",
+      "tools": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "topic": "Support & Triage",
+      "source_type": "Operations Playbook",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-016",
+      "title": "Build a content calendar from real customer questions",
+      "url": "https://shipflows.app/workflows/content-calendar-from-questions",
+      "tools": [
+        "ChatGPT Agent",
+        "Cursor"
+      ],
+      "topic": "Growth & Content",
+      "source_type": "Community Pattern",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-017",
+      "title": "Review a vendor contract against a one-page checklist",
+      "url": "https://shipflows.app/workflows/vendor-contract-review",
+      "tools": [
+        "Codex",
+        "Claude Code"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "Operations Playbook",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-018",
+      "title": "Close the week with a solo founder review",
+      "url": "https://shipflows.app/workflows/solo-founder-weekly-review",
+      "tools": [
+        "Hermes Agent",
+        "Cursor"
+      ],
+      "topic": "Solo Founder Ops",
+      "source_type": "Community Pattern",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-019",
+      "title": "Mine public reviews for product and listing insights",
+      "url": "https://shipflows.app/workflows/review-mining-insights",
+      "tools": [
+        "Codex",
+        "ChatGPT Agent"
+      ],
+      "topic": "Research & Signals",
+      "source_type": "Community Pattern",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-020",
+      "title": "Recover abandoned carts with specific, policy-safe notes",
+      "url": "https://shipflows.app/workflows/abandoned-cart-recovery",
+      "tools": [
+        "Make",
+        "Grok Bot"
+      ],
+      "topic": "E-commerce Ops",
+      "source_type": "Operations Playbook",
+      "source_name": "",
+      "source_urls": [],
+      "updated": "2026-12-23",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-021",
+      "title": "Run one ticket through a four-agent coding team",
+      "url": "https://shipflows.app/workflows/four-agent-ticket-loop",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "dev.to article",
+      "source_name": "Shubham on dev.to",
+      "source_urls": [
+        "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og"
+      ],
+      "updated": "2026-12-24",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-022",
+      "title": "File scanned documents under the year they cover",
+      "url": "https://shipflows.app/workflows/file-documents-by-period",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "Reddit r/n8n post",
+      "source_name": "u/Euphronic on Reddit",
+      "source_urls": [
+        "https://www.reddit.com/r/n8n/comments/1ymaqkg/documents_kept_landing_under_the_wrong_year/",
+        "https://gist.github.com/Euphronic/cb470d39a98228c3ca96a679c669238a"
+      ],
+      "updated": "2026-12-24",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-023",
+      "title": "Chase late supplier deliveries and warn customers",
+      "url": "https://shipflows.app/workflows/late-supplier-delivery-chaser",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "n8n template",
+      "source_name": "YANG on n8n",
+      "source_urls": [
+        "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/"
+      ],
+      "updated": "2026-12-24",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-024",
+      "title": "Sort website leads and hold each reply as a draft",
+      "url": "https://shipflows.app/workflows/website-lead-reply-drafts",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "n8n template",
+      "source_name": "Fabian Ilg on n8n",
+      "source_urls": [
+        "https://n8n.io/workflows/25530-sort-website-leads-and-draft-human-in-the-loop-replies-with-openrouter-ai/"
+      ],
+      "updated": "2026-12-24",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-025",
+      "title": "Score an RFP before deciding whether to bid",
+      "url": "https://shipflows.app/workflows/rfp-fit-check",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "GitHub project",
+      "source_name": "RFP Fit Check by sferawebnyc",
+      "source_urls": [
+        "https://github.com/sferawebnyc/RFP-Fit-Check"
+      ],
+      "updated": "2026-12-24",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-026",
+      "title": "Run a job search from one briefing file",
+      "url": "https://shipflows.app/workflows/claude-code-job-search",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Solo Founder Ops",
+      "source_type": "dev.to article",
+      "source_name": "Chuck Meyer on dev.to",
+      "source_urls": [
+        "https://dev.to/chuckm/job-hunting-with-claude-code-ten-weeks-293-commits-and-an-offer-3kk3"
+      ],
+      "updated": "2026-12-24",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-027",
+      "title": "Turn a task board move into a reviewed pull request",
+      "url": "https://shipflows.app/workflows/task-board-to-reviewed-pr",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "dev.to article",
+      "source_name": "Alex on dev.to",
+      "source_urls": [
+        "https://dev.to/irongvo/how-i-connectedopenai-dot-todoist-github-andclaude-into-one-ai-developmentteam-2e90"
+      ],
+      "updated": "2026-12-24",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-028",
+      "title": "Draft a newsletter issue with every number checked",
+      "url": "https://shipflows.app/workflows/fact-checked-newsletter-issue",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Growth & Content",
+      "source_type": "GitHub project",
+      "source_name": "GOAT Mode Newsletter Agent by jasaunthecoder",
+      "source_urls": [
+        "https://github.com/jasaunthecoder/ai-agentic-workflow-newsletter"
+      ],
+      "updated": "2026-12-24",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-029",
+      "title": "Turn an error screenshot into first checks to run",
+      "url": "https://shipflows.app/workflows/error-screenshot-diagnosis",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Support & Triage",
+      "source_type": "dev.to article",
+      "source_name": "Daniele Michelin on dev.to",
+      "source_urls": [
+        "https://dev.to/mikweb2025design/screenshot-in-diagnosis-out-this-n8n-workflow-reads-error-pages-and-replies-with-cause-and-2fb1",
+        "https://daniele-michelin.com/assets/n8n/fehlerfoto.json"
+      ],
+      "updated": "2026-12-24",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-030",
+      "title": "Compare supplier quotes by what they really cost",
+      "url": "https://shipflows.app/workflows/supplier-quote-comparison",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "GitHub project",
+      "source_name": "saizul on GitHub",
+      "source_urls": [
+        "https://github.com/saizul/n8n-ai-supplier-quotation-comparison"
+      ],
+      "updated": "2026-12-25",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-031",
+      "title": "Put a budget and privacy gate in front of AI calls",
+      "url": "https://shipflows.app/workflows/ai-request-budget-gate",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "n8n template",
+      "source_name": "Steve Li (Zero-Fluff Ops) on n8n",
+      "source_urls": [
+        "https://n8n.io/workflows/25981-govern-ai-agent-spend-and-pii-policy-with-openai-slack-and-gmail/"
+      ],
+      "updated": "2026-12-25",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-032",
+      "title": "Triage security findings before they become issues",
+      "url": "https://shipflows.app/workflows/security-finding-triage",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "n8n template",
+      "source_name": "forgecrawl on n8n",
+      "source_urls": [
+        "https://n8n.io/workflows/25822-triage-security-findings-with-openai-notion-slack-and-github/"
+      ],
+      "updated": "2026-12-25",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-033",
+      "title": "Catch scheduled syncs that fail without an error",
+      "url": "https://shipflows.app/workflows/silent-sync-failure-alerts",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "dev.to article",
+      "source_name": "Hollowbeat on dev.to",
+      "source_urls": [
+        "https://dev.to/hollowbeat/catch-silent-n8n-failures-a-14-node-api-to-google-sheets-sync-with-validation-alerts-and-4o5n"
+      ],
+      "updated": "2026-12-25",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-034",
+      "title": "Stop webhook retries from charging customers twice",
+      "url": "https://shipflows.app/workflows/duplicate-webhook-gate",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "E-commerce Ops",
+      "source_type": "dev.to article",
+      "source_name": "CortexFlow on dev.to",
+      "source_urls": [
+        "https://dev.to/cortexflow_tech/fix-duplicate-orders-and-charges-from-webhook-retries-in-n8n-idempotency-gate-pattern-2af5"
+      ],
+      "updated": "2026-12-25",
+      "in_sample_repo": true
+    },
+    {
+      "id": "BP-035",
+      "title": "Take a feature from request to release with owner gates",
+      "url": "https://shipflows.app/workflows/owner-gated-feature-build",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "GitHub project",
+      "source_name": "avihaymenahem on GitHub",
+      "source_urls": [
+        "https://github.com/avihaymenahem/claude-workflow"
+      ],
+      "updated": "2026-12-25",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-036",
+      "title": "Split a messy lead list into three safe queues",
+      "url": "https://shipflows.app/workflows/lead-list-cleanup-queues",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "dev.to article",
+      "source_name": "Zhang Enquan on dev.to",
+      "source_urls": [
+        "https://dev.to/devenquan/i-built-an-n8n-workflow-that-cleans-a-messy-lead-list-into-three-queues-and-keeps-opt-outs-out-of-43nh"
+      ],
+      "updated": "2026-12-25",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-037",
+      "title": "Build a local business list from OpenStreetMap",
+      "url": "https://shipflows.app/workflows/local-business-list-openstreetmap",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Research & Signals",
+      "source_type": "Reddit r/n8n post",
+      "source_name": "u/junjunying_Ride_941 on Reddit",
+      "source_urls": [
+        "https://www.reddit.com/r/n8n/comments/1yrvyhi/i_built_a_0api_local_b2b_lead_scraper_workflow_in/",
+        "https://github.com/Seve11en/leadradar-n8n-free-scraper"
+      ],
+      "updated": "2026-12-25",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-038",
+      "title": "Turn an invoice photo into an approved Odoo entry",
+      "url": "https://shipflows.app/workflows/invoice-photo-to-odoo",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "GitHub project",
+      "source_name": "jovinjuan on GitHub",
+      "source_urls": [
+        "https://github.com/jovinjuan/agentic-invoice-automation"
+      ],
+      "updated": "2026-12-25",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-039",
+      "title": "Get sourced social drafts by email twice a day",
+      "url": "https://shipflows.app/workflows/scheduled-social-draft-emails",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Growth & Content",
+      "source_type": "Reddit r/AI_Agents post",
+      "source_name": "u/RoyPartha04 on Reddit",
+      "source_urls": [
+        "https://www.reddit.com/r/AI_Agents/comments/1yrugbt/cloudflare_workers_looked_too_generous_not_to/",
+        "https://github.com/roypr/social-agent"
+      ],
+      "updated": "2026-12-25",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-040",
+      "title": "Ask a spreadsheet questions without trusting AI math",
+      "url": "https://shipflows.app/workflows/spreadsheet-questions-checked-math",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "GitHub project",
+      "source_name": "saizul on GitHub",
+      "source_urls": [
+        "https://github.com/saizul/n8n-ai-data-analyst-csv-chat"
+      ],
+      "updated": "2026-12-26",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-041",
+      "title": "Run a booking chat that cannot double-book",
+      "url": "https://shipflows.app/workflows/booking-chat-without-double-bookings",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Support & Triage",
+      "source_type": "GitHub project",
+      "source_name": "TANJIRWEBDEV on GitHub",
+      "source_urls": [
+        "https://github.com/TANJIRWEBDEV/ai-booking-chatbot-n8n"
+      ],
+      "updated": "2026-12-26",
+      "in_sample_repo": true
+    },
+    {
+      "id": "BP-042",
+      "title": "Turn a quote request email into a priced reply",
+      "url": "https://shipflows.app/workflows/quote-request-to-priced-reply",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "n8n template",
+      "source_name": "YANG on n8n",
+      "source_urls": [
+        "https://n8n.io/workflows/24893-quote-b2b-rfq-emails-with-gmail-google-sheets-and-gemini/"
+      ],
+      "updated": "2026-12-26",
+      "in_sample_repo": true
+    },
+    {
+      "id": "BP-043",
+      "title": "Check freight invoices against your contract rates",
+      "url": "https://shipflows.app/workflows/freight-invoice-rate-check",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "n8n template",
+      "source_name": "Wayan Phantom Megaditha on n8n",
+      "source_urls": [
+        "https://n8n.io/workflows/24772-audit-freight-carrier-invoices-against-rate-cards-with-gemini-and-google-sheets/"
+      ],
+      "updated": "2026-12-26",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-044",
+      "title": "Filter junk ad leads and trace the ad behind them",
+      "url": "https://shipflows.app/workflows/junk-ad-lead-filter",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Growth & Content",
+      "source_type": "n8n template",
+      "source_name": "Wayan Phantom Megaditha on n8n",
+      "source_urls": [
+        "https://n8n.io/workflows/24773-flag-junk-meta-lead-ad-submissions-with-gemini-google-sheets-and-whatsapp/"
+      ],
+      "updated": "2026-12-26",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-045",
+      "title": "Code customer interviews with every quote checked",
+      "url": "https://shipflows.app/workflows/interview-coding-with-checked-quotes",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Research & Signals",
+      "source_type": "dev.to article",
+      "source_name": "Matt Payne on dev.to",
+      "source_urls": [
+        "https://dev.to/mattpayne/using-claude-to-conduct-qualitative-analysis-write-the-tests-before-the-prompt-5fg8"
+      ],
+      "updated": "2026-12-26",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-046",
+      "title": "Let a script decide when a coding agent is done",
+      "url": "https://shipflows.app/workflows/coding-agent-done-check",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "dev.to article",
+      "source_name": "Filippo Calabrese on dev.to",
+      "source_urls": [
+        "https://dev.to/dot_phil/my-coding-agent-doesnt-decide-when-its-done-a-9-line-script-does-and-it-has-two-holes-2og3"
+      ],
+      "updated": "2026-12-26",
+      "in_sample_repo": true
+    },
+    {
+      "id": "BP-047",
+      "title": "Build an Instagram carousel that passes a final check",
+      "url": "https://shipflows.app/workflows/instagram-carousel-with-final-check",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Growth & Content",
+      "source_type": "GitHub project",
+      "source_name": "luckshay4real on GitHub",
+      "source_urls": [
+        "https://github.com/luckshay4real/carousel-kitchen"
+      ],
+      "updated": "2026-12-26",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-048",
+      "title": "Plan a week of meals from what is already at home",
+      "url": "https://shipflows.app/workflows/pantry-aware-weekly-menu",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Solo Founder Ops",
+      "source_type": "dev.to article",
+      "source_name": "Àlex Guardiola on dev.to",
+      "source_urls": [
+        "https://dev.to/alexguardiola/a-kitchen-assistant-for-two-on-a-raspberry-pi-telegram-grocy-tandoor-and-n8n-3364",
+        "https://github.com/alexguardiola/pi-kitchen-assistant"
+      ],
+      "updated": "2026-12-26",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-049",
+      "title": "Turn overdue invoices into a week of follow-ups",
+      "url": "https://shipflows.app/workflows/overdue-payment-collection-plan",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "GitHub project",
+      "source_name": "saizul on GitHub",
+      "source_urls": [
+        "https://github.com/saizul/n8n-ai-dues-collection-payment-reminder"
+      ],
+      "updated": "2026-12-26",
+      "in_sample_repo": true
+    },
+    {
+      "id": "BP-050",
+      "title": "Decide venue booking requests with one tap",
+      "url": "https://shipflows.app/workflows/venue-requests-one-tap-decision",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "GitHub project",
+      "source_name": "zarko-ajd on GitHub",
+      "source_urls": [
+        "https://github.com/zarko-ajd/venue-booking-automation"
+      ],
+      "updated": "2026-12-27",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-051",
+      "title": "Spot the customer reviews that need an answer today",
+      "url": "https://shipflows.app/workflows/urgent-review-alerts",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Support & Triage",
+      "source_type": "GitHub project",
+      "source_name": "yaren-atici on GitHub",
+      "source_urls": [
+        "https://github.com/yaren-atici/review-radar"
+      ],
+      "updated": "2026-12-27",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-052",
+      "title": "Match payment screenshots to open orders",
+      "url": "https://shipflows.app/workflows/payment-receipt-screenshot-check",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "E-commerce Ops",
+      "source_type": "n8n template",
+      "source_name": "Wayan Phantom Megaditha on n8n",
+      "source_urls": [
+        "https://n8n.io/workflows/24752-verify-whatsapp-payment-receipts-with-gemini-and-google-sheets/"
+      ],
+      "updated": "2026-12-27",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-053",
+      "title": "Quote used phone trade-ins from your own price grid",
+      "url": "https://shipflows.app/workflows/device-trade-in-offers",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "E-commerce Ops",
+      "source_type": "n8n template",
+      "source_name": "Wayan Phantom Megaditha on n8n",
+      "source_urls": [
+        "https://n8n.io/workflows/24952-grade-device-trade-ins-and-approve-buyback-offers-with-gemini-postgres-and-slack/"
+      ],
+      "updated": "2026-12-27",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-054",
+      "title": "Get a reminder before a contract renews itself",
+      "url": "https://shipflows.app/workflows/contract-notice-deadline-reminders",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "n8n template",
+      "source_name": "Truveroai on n8n",
+      "source_urls": [
+        "https://n8n.io/workflows/25395-track-contract-renewal-deadlines-with-openai-and-microsoft-outlook/"
+      ],
+      "updated": "2026-12-27",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-055",
+      "title": "Check expense claims before they reach the manager",
+      "url": "https://shipflows.app/workflows/expense-claims-with-limits",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "GitHub project",
+      "source_name": "ambuj90 on GitHub",
+      "source_urls": [
+        "https://github.com/ambuj90/expenseflow-n8n-google-sheets"
+      ],
+      "updated": "2026-12-27",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-056",
+      "title": "Show audience feedback live without the bad surprises",
+      "url": "https://shipflows.app/workflows/live-audience-feedback-wall",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Growth & Content",
+      "source_type": "GitHub project",
+      "source_name": "mehdismekouar on GitHub",
+      "source_urls": [
+        "https://github.com/mehdismekouar/n8n-demo"
+      ],
+      "updated": "2026-12-27",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-057",
+      "title": "Turn one article into four drafts you approve in a sheet",
+      "url": "https://shipflows.app/workflows/one-article-four-drafts",
+      "tools": [
+        "n8n"
+      ],
+      "topic": "Growth & Content",
+      "source_type": "GitHub project",
+      "source_name": "ramonaljr on GitHub",
+      "source_urls": [
+        "https://github.com/ramonaljr/n8n-ai-content-repurposing"
+      ],
+      "updated": "2026-12-27",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-058",
+      "title": "Build exam notes that point back to the lecture",
+      "url": "https://shipflows.app/workflows/exam-notes-with-timestamps",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Research & Signals",
+      "source_type": "GitHub project",
+      "source_name": "PUNCKe on GitHub",
+      "source_urls": [
+        "https://github.com/PUNCKe/exam-prep-workflow"
+      ],
+      "updated": "2026-12-27",
+      "in_sample_repo": false
+    },
+    {
+      "id": "BP-059",
+      "title": "Test AI-written results on users with known answers",
+      "url": "https://shipflows.app/workflows/simulated-users-truth-check",
+      "tools": [
+        "Claude Code"
+      ],
+      "topic": "Work & Ops",
+      "source_type": "Reddit r/ClaudeAI post",
+      "source_name": "u/philosophle on r/ClaudeAI",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1ytcj64/my_claude_code_workflow_for_things_normal_tests/"
+      ],
+      "updated": "2026-12-27",
+      "in_sample_repo": false
+    }
+  ]
+}
